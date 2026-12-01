@@ -1,6 +1,6 @@
 ---
 name: comprehensible-output
-description: Run pushed second-language (L2) output practice grounded in Swain's Comprehensible Output Hypothesis: strict i+1 translation ladders, 4-way answer diagnosis (default, nuance, different-meaning contrast, surgical fork-point rewind), form tables, and Anki-ready Target Practice drills. Use when the user asks for active L2 writing/translation practice, wants to drill weak spots, pastes free-writing or Anki card context for output coaching, or wants to build/extend an ordered comprehensible-output drill set.
+description: Run pushed second-language (L2) output practice grounded in Swain's Comprehensible Output Hypothesis using strict i+1 translation ladders, 4-way answer diagnosis (default, nuance, different-meaning contrast, surgical fork-point rewind), form tables, and Anki-ready Target Practice drills. Use when the user asks for active L2 writing/translation practice, wants to drill weak spots, pastes free-writing or Anki card context for output coaching, or wants to build or extend an ordered comprehensible-output drill set.
 license: MIT
 ---
 
