@@ -16,8 +16,6 @@ Or install globally across supported coding agents (Claude Code, Codex, Cursor, 
 npx skills add hiAndrewQuinn/comprehensible-output -g
 ```
 
-*(Or from a local clone while this repository is private: `npx skills add ~/Code/comprehensible-output -g`.)*
-
 ## How `/comprehensible-output` Works
 
 1. **Strict $i+1$ Production Ladders:** Each prompt adds at most **one** new element on top of forms you already produced cleanly, with predictive L1 disambiguation and optional `Context:`.
